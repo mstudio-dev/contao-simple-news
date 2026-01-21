@@ -68,7 +68,5 @@ $GLOBALS['TL_DCA']['tl_news']['list']['label']['label_callback'] = [
 // 4. onsubmit Callback für die automatische Teaser-Verarbeitung
 $GLOBALS['TL_DCA']['tl_news']['config']['onsubmit_callback'][] = [
     'Mstudio\ContaoSimpleNews\EventListener\NewsTeaserListener',
-    'onSubmmitCallback'
-];
-
+    'onSubmitNews'
 ];
