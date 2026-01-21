@@ -1,0 +1,10 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    Mstudio\ContaoSimpleNews\:
+        resource: '../src/'
+        exclude:
+            - '../src/ContaoManager'
+            - '../src/MstudioContaoSimpleNewsBundle.php'
