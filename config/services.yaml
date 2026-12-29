@@ -1,10 +1,18 @@
 services:
-    _defaults:
-        autowire: true
-        autoconfigure: true
+  _defaults:
+    autowire: true
+    autoconfigure: true
 
-    Mstudio\ContaoSimpleNews\:
-        resource: '../src/'
-        exclude:
-            - '../src/ContaoManager'
-            - '../src/MstudioContaoSimpleNewsBundle.php'
+  Mstudio\ContaoSimpleNews\:
+    resource: '../src/'
+    exclude:
+      - '../src/ContaoManager'
+      - '../src/MstudioContaoSimpleNewsBundle.php'
+
+  Mstudio\ContaoSimpleNews\EventListener\NewsTeaserListener:
+    arguments:
+      $teaserMaxLength: '%mstudio_contao_simple_news.teaser_max_length%'
+      $autoTeaserImage: '%mstudio_contao_simple_news.auto_teaser_image%'
+      $autoGalleryElement: '%mstudio_contao_simple_news.auto_gallery_element%'
+      $galleryPerRow: '%mstudio_contao_simple_news.gallery_per_row%'
+      $galleryFullsize: '%mstudio_contao_simple_news.gallery_fullsize%'
