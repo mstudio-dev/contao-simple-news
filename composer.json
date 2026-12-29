@@ -1,18 +1,30 @@
 {
     "name": "mstudio-dev/contao-simple-news",
-    "description": "Vereinfachte News-Verwaltung mit automatischem Teaser-Kürzen und integrierter Bildgalerie.",
-    "version": "1.0.0",
+    "description": "Vereinfachte News-Verwaltung für Contao 5.7 & 6.x mit automatischem Teaser-Kürzen, Teaserbild und integrierter Bildgalerie.",
+    "version": "2.0.0",
     "type": "contao-bundle",
     "license": "MIT",
     "authors": [
         {
-            "name": "Markus Schnagl"
+            "name": "Markus Schnagl",
+            "email": "mail@mstudio.de",
+            "homepage": "https://mstudio.de"
         }
     ],
+    "homepage": "https://github.com/mstudio-dev/contao-simple-news",
+    "support": {
+        "source": "https://github.com/mstudio-dev/contao-simple-news"
+    },
     "require": {
-        "php": "^8.1",
-        "contao/core-bundle": "^5.3",
-        "contao/news-bundle": "^5.3"
+        "php": "^8.2",
+        "ext-mbstring": "*",
+        "contao/core-bundle": "^5.6 || ^6.0",
+        "contao/news-bundle": "^5.6 || ^6.0",
+        "contao/manager-plugin": "^2.0",
+        "doctrine/dbal": "^3.6 || ^4.0",
+        "symfony/config": "^6.4 || ^7.0 || ^8.0",
+        "symfony/dependency-injection": "^6.4 || ^7.0 || ^8.0",
+        "symfony/http-kernel": "^6.4 || ^7.0 || ^8.0"
     },
     "autoload": {
         "psr-4": {
